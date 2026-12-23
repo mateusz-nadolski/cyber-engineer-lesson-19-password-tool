@@ -2,3 +2,4 @@
 __pycache__/
 *.py[cod]
 password_check_enhanced.py
+.DS_Store
